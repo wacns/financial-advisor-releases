@@ -2,6 +2,63 @@
 
 Public release history. Application source remains private.
 
+## 1.7.2
+
+Signing in works on phones, and the sign-in page no longer overlaps itself on narrow screens.
+
+### What's Changed
+
+- Align hosted migration history and restore deployment attribution by @wacns in [063ccdf](https://github.com/wacns/Financial-Advisor/commit/063ccdf0280834bc34f545c49fca1283cf4eafaa)
+- Record verified v1.7.1 release and production checks by @wacns in [62daf12](https://github.com/wacns/Financial-Advisor/commit/62daf1232bf4f0aa959ee1bfbf5580be13af4875)
+- Fix Settings crash when leaving the demo by @wacns in [88e8a9f](https://github.com/wacns/Financial-Advisor/commit/88e8a9f1b7544eb0eb247eef6f0a094b497796e9)
+- Add TypeScript conversion design by @wacns in [#3](https://github.com/wacns/Financial-Advisor/pull/3)
+- Add an all-rights-reserved notice for the source code by @wacns in [7e01393](https://github.com/wacns/Financial-Advisor/commit/7e01393c4c0bd98da394a4413a4bbf348786d41d)
+- Bump fast-uri from 3.1.8 to 3.1.9 by @dependabot[bot] in [#1](https://github.com/wacns/Financial-Advisor/pull/1)
+- Fix open dependency alerts and configure Dependabot by @wacns in [#4](https://github.com/wacns/Financial-Advisor/pull/4)
+- Bump js-yaml from 4.3.2 to 5.5.0 in /desktop by @dependabot[bot] in [#5](https://github.com/wacns/Financial-Advisor/pull/5)
+- Dependabot: keep Expo SDK pins and update Firebase packages together by @wacns in [#13](https://github.com/wacns/Financial-Advisor/pull/13)
+- Bump the tooling group across 1 directory with 2 updates by @dependabot[bot] in [#9](https://github.com/wacns/Financial-Advisor/pull/9)
+- Bump the expo-sdk group across 1 directory with 7 updates by @dependabot[bot] in [#14](https://github.com/wacns/Financial-Advisor/pull/14)
+- Bump the firebase group with 2 updates by @dependabot[bot] in [#15](https://github.com/wacns/Financial-Advisor/pull/15)
+- Bump the actions group across 1 directory with 3 updates by @dependabot[bot] in [#8](https://github.com/wacns/Financial-Advisor/pull/8)
+- Bump electron-updater from 6.8.9 to 6.8.11 in /desktop by @dependabot[bot] in [#6](https://github.com/wacns/Financial-Advisor/pull/6)
+- Bump electron from 44.9.3 to 45.0.0 by @dependabot[bot] in [#10](https://github.com/wacns/Financial-Advisor/pull/10)
+- Run device checks on main and its pull requests; apply Expo patches \[ios\] by @wacns in [#16](https://github.com/wacns/Financial-Advisor/pull/16)
+- Bump terser from 5.51.2 to 5.51.4 by @dependabot[bot] in [#32](https://github.com/wacns/Financial-Advisor/pull/32)
+- Bump websocket-driver from 0.7.5 to 0.8.3 by @dependabot[bot] in [#33](https://github.com/wacns/Financial-Advisor/pull/33)
+- Bump node-forge from 1.4.0 to 1.4.4 by @dependabot[bot] in [#34](https://github.com/wacns/Financial-Advisor/pull/34)
+- Bump cross-spawn from 7.0.6 to 7.1.2 by @dependabot[bot] in [#35](https://github.com/wacns/Financial-Advisor/pull/35)
+- Bump vite from 8.3.5 to 8.4.4 by @dependabot[bot] in [#37](https://github.com/wacns/Financial-Advisor/pull/37)
+- Fix Google sign-in and email sign-up on phones by @wacns in [#44](https://github.com/wacns/Financial-Advisor/pull/44)
+- Stop the welcome panel covering the sign-in form on narrow screens by @wacns in [#45](https://github.com/wacns/Financial-Advisor/pull/45)
+- Prepare 1.7.2 by @wacns in [#46](https://github.com/wacns/Financial-Advisor/pull/46)
+- Don't run the device checks twice for the same content \[ios\] by @wacns in [#47](https://github.com/wacns/Financial-Advisor/pull/47)
+
+### Release highlights
+
+- Fix Continue with Google and creating an account by email in the phone apps. Both stopped with "undefined is not a function" before contacting the server.
+- Fix the sign-in page on narrow screens, where the green welcome panel covered the top of the form.
+- Fix a crash in Settings when leaving the demo.
+- Update the desktop app to Electron 45 and its updater to 6.8.11.
+- Update Expo SDK 58 to its current patch versions, and update other dependencies, including security fixes.
+- Convert the app, the desktop shell and the build scripts to TypeScript. This isn't meant to change how anything works.
+
+### Installers
+
+APK/AAB, unsigned IPA, EXE, DMG/ZIP and AppImage/DEB are version 1.7.2. On phones, install the new app file: this version can't arrive as an update inside 1.7.1.
+
+### Known limitations
+
+- Google sign-in was tried on an iPhone. It has not been tried on an Android phone or in the desktop app.
+- On phones, creating an account by email and opening its confirmation link have not been tried on a real device. The link stops working if you start another sign-in before opening it.
+- The IPA requires signing before installation, and desktop builds are unsigned. macOS updates remain manual.
+
+**Full Changelog**: https://github.com/wacns/Financial-Advisor/compare/v1.7.1...v1.7.2
+
+Source commit, PR and comparison links require access to the private source repository.
+
+[Public release history](https://github.com/wacns/financial-advisor-releases/blob/main/CHANGELOG.md)
+
 ## 1.7.1
 
 AI funding choices, a budget-feature audit and clearer release names.

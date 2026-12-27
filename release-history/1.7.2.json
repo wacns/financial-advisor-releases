@@ -1,0 +1,185 @@
+{
+  "version": "1.7.2",
+  "sourceRepository": "wacns/Financial-Advisor",
+  "baseRef": "v1.7.1",
+  "headRef": "v1.7.2",
+  "baseSha": "3fe90232c8c52006dbdcb49af9771c9956d02589",
+  "headSha": "8bfe920768ee72459624a03af84750983a963e1c",
+  "entries": [
+    {
+      "type": "commit",
+      "sha": "063ccdf0280834bc34f545c49fca1283cf4eafaa",
+      "title": "Align hosted migration history and restore deployment attribution",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/commit/063ccdf0280834bc34f545c49fca1283cf4eafaa"
+    },
+    {
+      "type": "commit",
+      "sha": "62daf1232bf4f0aa959ee1bfbf5580be13af4875",
+      "title": "Record verified v1.7.1 release and production checks",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/commit/62daf1232bf4f0aa959ee1bfbf5580be13af4875"
+    },
+    {
+      "type": "commit",
+      "sha": "88e8a9f1b7544eb0eb247eef6f0a094b497796e9",
+      "title": "Fix Settings crash when leaving the demo",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/commit/88e8a9f1b7544eb0eb247eef6f0a094b497796e9"
+    },
+    {
+      "type": "pull",
+      "number": 3,
+      "title": "Add TypeScript conversion design",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/3"
+    },
+    {
+      "type": "commit",
+      "sha": "7e01393c4c0bd98da394a4413a4bbf348786d41d",
+      "title": "Add an all-rights-reserved notice for the source code",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/commit/7e01393c4c0bd98da394a4413a4bbf348786d41d"
+    },
+    {
+      "type": "pull",
+      "number": 1,
+      "title": "Bump fast-uri from 3.1.8 to 3.1.9",
+      "author": "dependabot[bot]",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/1"
+    },
+    {
+      "type": "pull",
+      "number": 4,
+      "title": "Fix open dependency alerts and configure Dependabot",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/4"
+    },
+    {
+      "type": "pull",
+      "number": 5,
+      "title": "Bump js-yaml from 4.3.2 to 5.5.0 in /desktop",
+      "author": "dependabot[bot]",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/5"
+    },
+    {
+      "type": "pull",
+      "number": 13,
+      "title": "Dependabot: keep Expo SDK pins and update Firebase packages together",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/13"
+    },
+    {
+      "type": "pull",
+      "number": 9,
+      "title": "Bump the tooling group across 1 directory with 2 updates",
+      "author": "dependabot[bot]",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/9"
+    },
+    {
+      "type": "pull",
+      "number": 14,
+      "title": "Bump the expo-sdk group across 1 directory with 7 updates",
+      "author": "dependabot[bot]",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/14"
+    },
+    {
+      "type": "pull",
+      "number": 15,
+      "title": "Bump the firebase group with 2 updates",
+      "author": "dependabot[bot]",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/15"
+    },
+    {
+      "type": "pull",
+      "number": 8,
+      "title": "Bump the actions group across 1 directory with 3 updates",
+      "author": "dependabot[bot]",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/8"
+    },
+    {
+      "type": "pull",
+      "number": 6,
+      "title": "Bump electron-updater from 6.8.9 to 6.8.11 in /desktop",
+      "author": "dependabot[bot]",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/6"
+    },
+    {
+      "type": "pull",
+      "number": 10,
+      "title": "Bump electron from 44.9.3 to 45.0.0",
+      "author": "dependabot[bot]",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/10"
+    },
+    {
+      "type": "pull",
+      "number": 16,
+      "title": "Run device checks on main and its pull requests; apply Expo patches [ios]",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/16"
+    },
+    {
+      "type": "pull",
+      "number": 32,
+      "title": "Bump terser from 5.51.2 to 5.51.4",
+      "author": "dependabot[bot]",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/32"
+    },
+    {
+      "type": "pull",
+      "number": 33,
+      "title": "Bump websocket-driver from 0.7.5 to 0.8.3",
+      "author": "dependabot[bot]",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/33"
+    },
+    {
+      "type": "pull",
+      "number": 34,
+      "title": "Bump node-forge from 1.4.0 to 1.4.4",
+      "author": "dependabot[bot]",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/34"
+    },
+    {
+      "type": "pull",
+      "number": 35,
+      "title": "Bump cross-spawn from 7.0.6 to 7.1.2",
+      "author": "dependabot[bot]",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/35"
+    },
+    {
+      "type": "pull",
+      "number": 37,
+      "title": "Bump vite from 8.3.5 to 8.4.4",
+      "author": "dependabot[bot]",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/37"
+    },
+    {
+      "type": "pull",
+      "number": 44,
+      "title": "Fix Google sign-in and email sign-up on phones",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/44"
+    },
+    {
+      "type": "pull",
+      "number": 45,
+      "title": "Stop the welcome panel covering the sign-in form on narrow screens",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/45"
+    },
+    {
+      "type": "pull",
+      "number": 46,
+      "title": "Prepare 1.7.2",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/46"
+    },
+    {
+      "type": "pull",
+      "number": 47,
+      "title": "Don't run the device checks twice for the same content [ios]",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/47"
+    }
+  ]
+}
