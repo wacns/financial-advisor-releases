@@ -1,0 +1,115 @@
+{
+  "version": "1.8.0",
+  "sourceRepository": "wacns/Financial-Advisor",
+  "baseRef": "v1.7.2",
+  "headRef": "v1.8.0",
+  "baseSha": "8bfe920768ee72459624a03af84750983a963e1c",
+  "headSha": "17e1125fb58154583e626bc45672f85f3046d879",
+  "entries": [
+    {
+      "type": "pull",
+      "number": 50,
+      "title": "Record the 1.7.2 release",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/50"
+    },
+    {
+      "type": "pull",
+      "number": 51,
+      "title": "Make the iPhone compiler cache work",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/51"
+    },
+    {
+      "type": "pull",
+      "number": 54,
+      "title": "Update dependencies: Firebase, Electron 45.3 and tools [ios]",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/54"
+    },
+    {
+      "type": "pull",
+      "number": 53,
+      "title": "Stop the device checks waiting for nothing [ios]",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/53"
+    },
+    {
+      "type": "pull",
+      "number": 55,
+      "title": "Fix the Google sign-in browser test",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/55"
+    },
+    {
+      "type": "pull",
+      "number": 56,
+      "title": "[ios] Keep amounts whole, fit phones and mirror Arabic pages correctly",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/56"
+    },
+    {
+      "type": "pull",
+      "number": 57,
+      "title": "Move to Node 26 [ios]",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/57"
+    },
+    {
+      "type": "pull",
+      "number": 58,
+      "title": "[ios] Translate the texts that still showed in English in Arabic",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/58"
+    },
+    {
+      "type": "pull",
+      "number": 60,
+      "title": "[ios] Start in the language used last",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/60"
+    },
+    {
+      "type": "pull",
+      "number": 59,
+      "title": "Fix the blank app after saving a weekly or yearly subscription",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/59"
+    },
+    {
+      "type": "pull",
+      "number": 61,
+      "title": "[ios] Show the remaining error messages in Arabic, and split tags on the Arabic comma",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/61"
+    },
+    {
+      "type": "pull",
+      "number": 62,
+      "title": "Let manual exchange rates be saved with all their decimals",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/62"
+    },
+    {
+      "type": "pull",
+      "number": 63,
+      "title": "Show a message when a page cannot be drawn, instead of a blank app",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/63"
+    },
+    {
+      "type": "pull",
+      "number": 66,
+      "title": "Release and merge without waiting for a Mac",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/66"
+    },
+    {
+      "type": "pull",
+      "number": 65,
+      "title": "Prepare 1.8.0",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/65"
+    }
+  ]
+}
