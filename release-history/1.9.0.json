@@ -1,0 +1,52 @@
+{
+  "version": "1.9.0",
+  "sourceRepository": "wacns/Financial-Advisor",
+  "baseRef": "v1.8.0",
+  "headRef": "v1.9.0",
+  "baseSha": "17e1125fb58154583e626bc45672f85f3046d879",
+  "headSha": "a5540968149267e349070639716626ebac40e57a",
+  "entries": [
+    {
+      "type": "pull",
+      "number": 67,
+      "title": "Add a Codemagic build for the iPhone file",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/67"
+    },
+    {
+      "type": "pull",
+      "number": 68,
+      "title": "Bump node-forge from 1.4.4 to 1.5.0",
+      "author": "dependabot[bot]",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/68"
+    },
+    {
+      "type": "pull",
+      "number": 69,
+      "title": "Use tar 8 and node-gyp 13 for desktop packaging",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/69"
+    },
+    {
+      "type": "pull",
+      "number": 70,
+      "title": "Show what each person has left in cash and on the card",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/70"
+    },
+    {
+      "type": "pull",
+      "number": 72,
+      "title": "Redesign every page for phones, save at once, and correct the money rules",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/72"
+    },
+    {
+      "type": "pull",
+      "number": 73,
+      "title": "Prepare 1.9.0",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/73"
+    }
+  ]
+}
