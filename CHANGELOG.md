@@ -2,6 +2,38 @@
 
 Public release history. Application source remains private.
 
+## 1.9.1
+
+A Done button on iPhones that saved a form too early is gone.
+
+### What's Changed
+
+- Build the iPhone file on Codemagic when GitHub has no free Mac by @wacns in [#75](https://github.com/wacns/Financial-Advisor/pull/75)
+- Run the iPhone checks on Macs that can compile the app by @wacns in [#76](https://github.com/wacns/Financial-Advisor/pull/76)
+- Show one Done above the iPhone's number keyboard by @wacns in [#77](https://github.com/wacns/Financial-Advisor/pull/77)
+- Prepare 1.9.1 by @wacns in [#78](https://github.com/wacns/Financial-Advisor/pull/78)
+
+### Release highlights
+
+- Fix the number keyboard on iPhones. Amount fields showed two Done buttons above it: the upper one closed the keyboard, and the lower one saved the form, even when it was not finished. Only the upper one is left.
+- Nothing else in the app changes. On Android, Windows, Linux and the website, this version works like 1.9.0.
+
+### Installers
+
+APK/AAB, EXE and AppImage/DEB are version 1.9.1. An iPhone that has 1.9.0 gets this version as an update inside the app: open it, close it and open it again, or use Settings > App updates. A new iPhone installs the unsigned IPA of [1.9.0](https://github.com/wacns/financial-advisor-releases/releases/tag/v1.9.0) first, and that then updates itself. There is no Mac desktop app: on a Mac, use the website.
+
+### Known limitations
+
+- The change was tested on an iPhone simulator. It has not been tried on a real iPhone.
+- An expense that was saved too early with the lower Done stays as it is. Open it to correct or delete it.
+- The IPA requires signing before installation, and desktop builds are unsigned.
+
+**Full Changelog**: https://github.com/wacns/Financial-Advisor/compare/v1.9.0...v1.9.1
+
+Source commit, PR and comparison links require access to the private source repository.
+
+[Public release history](https://github.com/wacns/financial-advisor-releases/blob/main/CHANGELOG.md)
+
 ## 1.9.0
 
 Personal money for each person, a new look on every page, and a change that could be lost while saving is fixed.

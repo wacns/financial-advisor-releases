@@ -1,0 +1,38 @@
+{
+  "version": "1.9.1",
+  "sourceRepository": "wacns/Financial-Advisor",
+  "baseRef": "v1.9.0",
+  "headRef": "v1.9.1",
+  "baseSha": "a5540968149267e349070639716626ebac40e57a",
+  "headSha": "edfa959371f147157a0b115a06c9c3cd030ce8cc",
+  "entries": [
+    {
+      "type": "pull",
+      "number": 75,
+      "title": "Build the iPhone file on Codemagic when GitHub has no free Mac",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/75"
+    },
+    {
+      "type": "pull",
+      "number": 76,
+      "title": "Run the iPhone checks on Macs that can compile the app",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/76"
+    },
+    {
+      "type": "pull",
+      "number": 77,
+      "title": "Show one Done above the iPhone's number keyboard",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/77"
+    },
+    {
+      "type": "pull",
+      "number": 78,
+      "title": "Prepare 1.9.1",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/78"
+    }
+  ]
+}
