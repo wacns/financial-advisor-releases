@@ -1,0 +1,17 @@
+{
+  "version": "1.10.1",
+  "sourceRepository": "wacns/Financial-Advisor",
+  "baseRef": "v1.10.0",
+  "headRef": "v1.10.1",
+  "baseSha": "d22a5a9d95d8ba15386ed6166d30b9592f055f62",
+  "headSha": "a2c8e1f025aba3634743416d3ffc420bb6636f05",
+  "entries": [
+    {
+      "type": "pull",
+      "number": 83,
+      "title": "Keep other devices' changes when a delete is undone offline (1.10.1)",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/83"
+    }
+  ]
+}
