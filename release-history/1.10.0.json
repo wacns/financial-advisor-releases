@@ -1,0 +1,24 @@
+{
+  "version": "1.10.0",
+  "sourceRepository": "wacns/Financial-Advisor",
+  "baseRef": "v1.9.1",
+  "headRef": "v1.10.0",
+  "baseSha": "edfa959371f147157a0b115a06c9c3cd030ce8cc",
+  "headSha": "d22a5a9d95d8ba15386ed6166d30b9592f055f62",
+  "entries": [
+    {
+      "type": "pull",
+      "number": 79,
+      "title": "Add Start fresh: a new start, or everything cleared",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/79"
+    },
+    {
+      "type": "pull",
+      "number": 80,
+      "title": "Prepare 1.10.0",
+      "author": "wacns",
+      "url": "https://github.com/wacns/Financial-Advisor/pull/80"
+    }
+  ]
+}
