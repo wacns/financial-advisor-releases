@@ -1,12 +1,12 @@
-version: 1.10.0
+version: 1.10.1
 files:
-  - url: https://github.com/wacns/financial-advisor-releases/releases/download/v1.10.0/FinancialAdvisor-1.10.0-linux-x86_64.AppImage
-    sha512: BbXmn7jdiIlfuGwAeoz9E/yJQDgdU9C1rcXTvzCA0aTX56Jlmi9AHnirKaYzdCIWtQLsfEPpTSC5HYgGVGG9LQ==
-    size: 146883951
-    blockMapSize: 152963
-  - url: https://github.com/wacns/financial-advisor-releases/releases/download/v1.10.0/FinancialAdvisor-1.10.0-linux-amd64.deb
-    sha512: yKQricwObZaIlknvjJP++i8mAc5Kp5W61DvBk1ovga+uSVkIwIqQmnPALQ6puqolWWLE0YlL5ALt7BeX6PUerA==
-    size: 118886236
-path: https://github.com/wacns/financial-advisor-releases/releases/download/v1.10.0/FinancialAdvisor-1.10.0-linux-x86_64.AppImage
-sha512: BbXmn7jdiIlfuGwAeoz9E/yJQDgdU9C1rcXTvzCA0aTX56Jlmi9AHnirKaYzdCIWtQLsfEPpTSC5HYgGVGG9LQ==
-releaseDate: '2026-12-31T06:18:26.961Z'
+  - url: https://github.com/wacns/financial-advisor-releases/releases/download/v1.10.1/FinancialAdvisor-1.10.1-linux-x86_64.AppImage
+    sha512: 4aigkw+GIddSRYz1K1F1qZZDd2F+xlHZv4XDtfSrYaDkcdHZWHnMqMY1ia0VkND40TzGiFoqzlK7trDO6ulilQ==
+    size: 146884001
+    blockMapSize: 153013
+  - url: https://github.com/wacns/financial-advisor-releases/releases/download/v1.10.1/FinancialAdvisor-1.10.1-linux-amd64.deb
+    sha512: 2w1blNx/x8fcJ+d4OkjWaChpahlzhBqqymdXonCGxaxwYIuOcj/IwMtxfWKUU5mvEx5tYQBp+vBX8vNYW8U86Q==
+    size: 118886252
+path: https://github.com/wacns/financial-advisor-releases/releases/download/v1.10.1/FinancialAdvisor-1.10.1-linux-x86_64.AppImage
+sha512: 4aigkw+GIddSRYz1K1F1qZZDd2F+xlHZv4XDtfSrYaDkcdHZWHnMqMY1ia0VkND40TzGiFoqzlK7trDO6ulilQ==
+releaseDate: '2026-12-31T13:02:16.275Z'

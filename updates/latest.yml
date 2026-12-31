@@ -1,8 +1,8 @@
-version: 1.10.0
+version: 1.10.1
 files:
-  - url: https://github.com/wacns/financial-advisor-releases/releases/download/v1.10.0/FinancialAdvisor-1.10.0-win-x64.exe
-    sha512: /MZJxSUQQb9a/S5uBDT9s2kGDUpTaX8bBMLfhLfXv63HaSeqvVpBT6p3bWDQQS4ZY+T6m/NBxOG3VkjV5B+BCg==
-    size: 137903954
-path: https://github.com/wacns/financial-advisor-releases/releases/download/v1.10.0/FinancialAdvisor-1.10.0-win-x64.exe
-sha512: /MZJxSUQQb9a/S5uBDT9s2kGDUpTaX8bBMLfhLfXv63HaSeqvVpBT6p3bWDQQS4ZY+T6m/NBxOG3VkjV5B+BCg==
-releaseDate: '2026-12-31T06:19:36.657Z'
+  - url: https://github.com/wacns/financial-advisor-releases/releases/download/v1.10.1/FinancialAdvisor-1.10.1-win-x64.exe
+    sha512: cfIYWnLM9MEBXVHAxwQUlamNsZiZ4THLn2JVURHSRJsJbvHICqKy4JngbQO2lU3o4feS9fSiEi4DHFEfHtUPZQ==
+    size: 137903842
+path: https://github.com/wacns/financial-advisor-releases/releases/download/v1.10.1/FinancialAdvisor-1.10.1-win-x64.exe
+sha512: cfIYWnLM9MEBXVHAxwQUlamNsZiZ4THLn2JVURHSRJsJbvHICqKy4JngbQO2lU3o4feS9fSiEi4DHFEfHtUPZQ==
+releaseDate: '2026-12-31T13:02:18.265Z'
